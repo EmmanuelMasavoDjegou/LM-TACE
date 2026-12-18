@@ -1,0 +1,35 @@
+{
+  "n": 1006,
+  "dates_after_end": {
+    "cr": 1,
+    "rel": 3,
+    "vi": 2,
+    "ehs": 1,
+    "unt": 3
+  },
+  "dates_missing": {
+    "cr": 0,
+    "rel": 0,
+    "vi": 0,
+    "ehs": 0,
+    "unt": 0
+  },
+  "counts": {
+    "dev": {
+      "n": 621,
+      "deaths": 552,
+      "vi": 158,
+      "ehs": 111,
+      "rel": 453,
+      "cr": 287
+    },
+    "val": {
+      "n": 385,
+      "deaths": 266,
+      "vi": 78,
+      "ehs": 48,
+      "rel": 246,
+      "cr": 195
+    }
+  }
+}
